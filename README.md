@@ -1,3 +1,4 @@
+📊 Power BI Dashboard Projects
 This repository contains interactive dashboards built using Power BI to analyze datasets and generate meaningful business insights.
 
 🔹 Features
